@@ -1,0 +1,12 @@
+# @parcel/watcher (pulled in by sass) ships prebuilt binaries as optional
+# dependencies; its install script only builds from source when none match,
+# so it stays off.
+allowBuilds:
+  '@parcel/watcher': false
+
+# The latest conventionalcommits preset renders release notes only with
+# conventional-changelog-writer 9, and the latest release-notes-generator and
+# commit-analyzer, which semantic-release brings, still ask for 8. Drop this
+# once they take 9.
+overrides:
+  conventional-changelog-writer: ^9.3.0
